@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Mart - My Orders</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/orders.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍬 Sweet Mart</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="orders.html">My Orders</a>
+        <a href="login.html">Login</a>
+    </div>
+</header>
+
+<section class="orders-banner">
+    <h1>My Orders 📦</h1>
+    <p>Check your order history and delivery status.</p>
+</section>
+
+<main class="orders-container">
+
+    <div class="orders-heading">
+        <h2>Order History</h2>
+
+        <select id="statusFilter">
+            <option value="All">All Orders</option>
+            <option value="Placed">Placed</option>
+            <option value="Processing">Processing</option>
+            <option value="Shipped">Shipped</option>
+            <option value="Delivered">Delivered</option>
+            <option value="Cancelled">Cancelled</option>
+        </select>
+    </div>
+
+    <div id="ordersList"></div>
+
+</main>
+
+<footer>
+    <h3>🍬 Sweet Mart</h3>
+    <p>Every Bite, A Little Happiness!</p>
+    <p>© 2026 Sweet Mart</p>
+</footer>
+
+<script src="js/orders.js"></script>
+
+</body>
+</html>

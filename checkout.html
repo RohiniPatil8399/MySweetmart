@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Mart - Checkout</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍬 Sweet Mart</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html">Login</a>
+    </div>
+</header>
+
+<section class="checkout-banner">
+    <h1>Checkout ❤️</h1>
+    <p>Complete your order details</p>
+</section>
+
+<main class="checkout-container">
+
+    <section class="customer-details">
+
+        <h2>Delivery Information</h2>
+
+        <form id="checkoutForm">
+
+            <label>Full Name *</label>
+            <input type="text" id="customerName"
+                   placeholder="Enter your full name" required
+                   minlength="3">
+
+            <label>Mobile Number *</label>
+            <input type="tel" id="mobile"
+                   placeholder="Enter 10 digit mobile number"
+                   pattern="[6-9][0-9]{9}"
+                   maxlength="10" required>
+
+            <label>Email Address *</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label>Complete Address *</label>
+            <textarea id="address"
+                      placeholder="House number, street, area"
+                      required minlength="10"></textarea>
+
+            <div class="form-row">
+                <div>
+                    <label>City *</label>
+                    <input type="text" id="city"
+                           placeholder="Enter city" required>
+                </div>
+
+                <div>
+                    <label>Pincode *</label>
+                    <input type="text" id="pincode"
+                           placeholder="6 digit pincode"
+                           pattern="[0-9]{6}"
+                           maxlength="6" required>
+                </div>
+            </div>
+
+            <h2>Payment Method</h2>
+
+            <div class="payment-option">
+                <label>
+                    <input type="radio" name="payment"
+                           value="COD" checked>
+                    💵 Cash on Delivery
+                </label>
+            </div>
+
+            <div class="payment-option">
+                <label>
+                    <input type="radio" name="payment"
+                           value="Online">
+                    💳 Online Payment
+                </label>
+            </div>
+
+            <button type="submit" class="place-order-btn">
+                Place Order ❤️
+            </button>
+
+        </form>
+
+    </section>
+
+    <section class="order-details">
+
+        <h2>Your Order Summary</h2>
+
+        <div id="checkoutItems"></div>
+
+        <hr>
+
+        <div class="total-row">
+            <span>Subtotal</span>
+            <span>₹<span id="subtotal">0</span></span>
+        </div>
+
+        <div class="total-row">
+            <span>Delivery</span>
+            <span>₹<span id="delivery">0</span></span>
+        </div>
+
+        <hr>
+
+        <div class="total-row grand-total">
+            <span>Grand Total</span>
+            <span>₹<span id="grandTotal">0</span></span>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>🍬 Sweet Mart</h3>
+    <p>Every Bite, A Little Happiness!</p>
+    <p>© 2026 Sweet Mart</p>
+</footer>
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

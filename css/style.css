@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background: #fffaf5;
+    color: #333;
+}
+header{
+    background: #8e2948;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+}
+nav, .header-actions{
+    display: flex;
+    gap: 20px;
+}
+header a{
+    color: white;
+    text-decoration: none;
+}
+header a:hover{
+    color: #ffcf70;
+}
+.hero{
+    background: linear-gradient(120deg,#ffe3dc,#f8d3dc);
+    min-height: 350px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.hero-content{
+    max-width: 500px;
+}
+.tagline{
+    color: #8e2948;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.hero h1{
+    font-size: 42px;
+    color: #8e2948;
+    margin: 18px 0;
+}
+.hero p{
+    font-size: 1.7;
+    margin-bottom: 22px;
+}
+.hero-emoji{
+    font-size: 75px;
+}
+.shop-btn, .offer-btn{
+    display: inline-block;
+    background: #8e2948;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.categories, .about{
+    text-align: center;
+    padding: 45px 6%;
+}
+.categories h2, .about h2{
+    color: #8e2948;
+    margin-bottom: 12px;
+}
+.category-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+.category-card{
+    background: white;
+    padding: 30px 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #8e2948;
+    box-shadow: 0 3px 12px #0001;
+    transition: 0.3s;
+}
+.category-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 6px 18px #0002;
+}
+.category-card span{
+    font-size: 45px;
+}
+.category-card h2{
+    margin-top: 15px;
+}
+.offers{
+    text-align: center;
+    padding: 45px 15px;
+    background: #f8e1d7;
+}
+.offers h2{
+    color: #8e2948;
+    margin-bottom: 12px;
+}
+.offers p{
+    margin-bottom: 20px;
+}
+.footer{
+    background: #8e2948;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    line-height: 2;
+}

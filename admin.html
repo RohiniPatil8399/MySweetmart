@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Mart - Admin Dashboard</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h2>🍰 Sweet Mart</h2>
+        <p>Admin Panel</p>
+
+        <a href="#dashboard">Dashboard</a>
+        <a href="#products">Manage Products</a>
+        <a href="#addProduct">Add Product</a>
+        <a href="#orders">Manage Orders</a>
+        <a href="index.html">Visit Website</a>
+
+        <button id="logoutBtn">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Admin Dashboard</h1>
+            <p>Welcome, Admin!</p>
+        </header>
+
+        <!-- Dashboard Statistics -->
+        <section id="dashboard">
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Products</h3>
+                    <h2 id="totalProducts">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Orders</h3>
+                    <h2 id="totalOrders">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Delivered Sales</h3>
+                    <h2 id="totalSales">₹0</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Add Product -->
+        <section id="addProduct" class="panel">
+            <h2>Add New Product</h2>
+
+            <form id="productForm">
+
+                <input type="text" id="productName"
+                    placeholder="Product Name" required>
+
+                <select id="productCategory" required>
+                    <option value="">Select Category</option>
+                    <option value="Indian Sweets">Indian Sweets</option>
+                    <option value="Chocolate">Chocolate</option>
+                    <option value="Cake">Cake</option>
+                    <option value="Ice Cream">Ice Cream</option>
+                </select>
+
+                <input type="number" id="productPrice"
+                    placeholder="Price" min="0.01" step="0.01" required>
+
+                <input type="number" id="productStock"
+                    placeholder="Stock Quantity" min="0" step="1" required>
+
+                <input type="text" id="productUnit"
+                    placeholder="Unit (e.g. 500g, 1kg, 1 piece)" required>
+
+                <input type="url" id="productImage"
+                    placeholder="Image URL (optional)">
+
+                <button type="submit">Add Product</button>
+                <p id="productMessage"></p>
+            </form>
+        </section>
+
+        <!-- Manage Products -->
+        <section id="products" class="panel">
+            <h2>Manage Products</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Manage Orders -->
+        <section id="orders" class="panel">
+            <h2>Manage Customer Orders</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Amount</th>
+                            <th>Payment</th>
+                            <th>Status</th>
+                            <th>Update</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orderTable"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

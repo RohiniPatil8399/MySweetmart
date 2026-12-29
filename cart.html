@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Mart - Shopping Cart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍬 Sweet Mart</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html">Login</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+    </div>
+</header>
+
+<section class="cart-banner">
+    <h1>My Shopping Cart 🛒</h1>
+    <p>Enjoy your favourite sweets!</p>
+</section>
+
+<main class="cart-container">
+
+    <section class="cart-products">
+        <h2>Cart Items</h2>
+
+        <div id="cartItems"></div>
+
+        <a href="products.html" class="continue-btn">
+            ← Continue Shopping
+        </a>
+    </section>
+
+    <section class="order-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span>₹<span id="subtotal">0</span></span>
+        </div>
+
+        <div class="summary-row">
+            <span>Delivery Charge</span>
+            <span>₹<span id="delivery">0</span></span>
+        </div>
+
+        <hr>
+
+        <div class="summary-row grand-total">
+            <span>Grand Total</span>
+            <span>₹<span id="grandTotal">0</span></span>
+        </div>
+
+        <button class="checkout-btn" onclick="goToCheckout()">
+            Proceed to Checkout →
+        </button>
+
+        <p class="secure-text">❤️ Thank you for shopping with us!</p>
+
+    </section>
+
+</main>
+
+<footer>
+    <h3>🍬 Sweet Mart</h3>
+    <p>Every Bite, A Little Happiness!</p>
+    <p>© 2026 Sweet Mart. All Rights Reserved.</p>
+</footer>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>

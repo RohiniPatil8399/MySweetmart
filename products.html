@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Mart - Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍬 Sweet Mart</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html">Login</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+    </div>
+</header>
+
+<section class="product-banner">
+    <h1>Our Delicious Products 🍰</h1>
+    <p>Discover Your Favourite Sweets!</p>
+</section>
+
+<section class="shop-section">
+
+    <h2>Explore Our Collection</h2>
+
+    <div class="shop-controls">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search products..."
+        >
+
+        <select id="sortSelect">
+            <option value="default">Sort By</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+        </select>
+    </div>
+
+    <div class="filter-buttons">
+        <button class="active" data-category="All">All</button>
+        <button data-category="Sweets">Sweets</button>
+        <button data-category="Chocolate">Chocolate</button>
+        <button data-category="Cake">Cake</button>
+        <button data-category="Ice Cream">Ice Cream</button>
+    </div>
+
+    <p id="resultCount" class="result-count"></p>
+
+    <div class="product-grid" id="productList">
+        <!-- Products will display here -->
+    </div>
+
+</section>
+
+<footer>
+    <h3>🍬 Sweet Mart</h3>
+    <p>Every Bite, A Little Happiness!</p>
+    <p>© 2026 Sweet Mart</p>
+</footer>
+
+<script src="js/products.js"></script>
+</body>
+</html>

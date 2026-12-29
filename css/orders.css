@@ -1,0 +1,185 @@
+.orders-banner {
+    background: #ffe2dc;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.orders-banner h1 {
+    color: #8e2948;
+    margin-bottom: 10px;
+}
+
+.orders-container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.orders-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.orders-heading h2 {
+    color: #8e2948;
+}
+
+.orders-heading select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.order-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.order-id {
+    color: #8e2948;
+    font-weight: bold;
+}
+
+.status {
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #fff0d5;
+    color: #946000;
+}
+
+.status.Processing {
+    background: #e7edff;
+    color: #3456a4;
+}
+
+.status.Shipped {
+    background: #e8e2ff;
+    color: #6746a0;
+}
+
+.status.Delivered {
+    background: #ddf5e4;
+    color: #218344;
+}
+
+.status.Cancelled {
+    background: #ffe1e1;
+    color: #bb3333;
+}
+
+.order-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 18px 0;
+}
+
+.order-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.order-info strong {
+    color: #444;
+}
+
+.ordered-products {
+    border-top: 1px solid #eee;
+    padding: 15px 0;
+}
+
+.ordered-products h3 {
+    color: #8e2948;
+    margin-bottom: 12px;
+}
+
+.ordered-product {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+.order-footer {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.order-total {
+    color: #8e2948;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.cancel-btn {
+    background: #fff;
+    color: #c33;
+    border: 1px solid #c33;
+    padding: 9px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    background: #c33;
+    color: white;
+}
+
+.empty-orders {
+    text-align: center;
+    padding: 50px 15px;
+    background: white;
+    border-radius: 12px;
+}
+
+.empty-orders .emoji {
+    font-size: 60px;
+}
+
+.empty-orders h3 {
+    color: #8e2948;
+    margin: 15px;
+}
+
+.empty-orders a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #8e2948;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+@media(max-width:600px) {
+    .order-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .order-header {
+        flex-direction: column;
+    }
+}
